@@ -1,0 +1,6 @@
+{
+  "Name": "LeaveRequests",
+  "ProjectType": "Process",
+  "Description": "Leave Requests: REFramework, one Excel row per transaction, result recorded before each Set Transaction Status, one summary email per run.",
+  "MainFile": "Main.xaml"
+}
